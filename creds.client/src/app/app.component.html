@@ -1,0 +1,26 @@
+<div *ngIf="(authService.currentUser$ | async) as user; else guest">
+  <p>Welcome, {{ user }}!</p>
+  <button (click)="authService.logout()">Logout</button>
+</div>
+<ng-template #guest>
+  <p>Please login or register.</p>
+</ng-template>
+
+<br />
+<br />
+<br />
+
+<div>
+  <button (click)="login()">Login</button>
+  <button (click)="doRefresh()">Refresh Token</button>
+
+  <h3>Access Token:</h3>
+  <pre>{{ accessToken }}</pre>
+
+  <h3>Refresh Token:</h3>
+  <pre>{{ refreshToken }}</pre>
+</div>
+
+
+<router-outlet></router-outlet>
+

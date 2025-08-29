@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "creds.client\\creds.client.esproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Creds.Server\\Creds.Server.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

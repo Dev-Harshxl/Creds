@@ -1,0 +1,10 @@
+{
+"SpaProxyServer": {
+"ServerUrl": "https://localhost:50343",
+"RedirectUrl": "",
+"LaunchCommand": "npm start",
+"WorkingDirectory": "C:\\Users\\HarshalGupta\\source\\repos\\Creds\\Creds.Server\\..\\creds.client",
+"MaxTimeoutInSeconds": "120",
+"KeepRunning": "false"
+}
+}
